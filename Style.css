@@ -1,0 +1,165 @@
+body {
+
+    margin: 0;
+}
+
+.logo {
+font-size: 30px;
+font-weight: bold;
+color: black;
+}
+
+.navbar {
+
+background-color: white;
+color: black;
+padding :  20px 50px ;
+border-bottom: 2px solid black;
+display:flex;
+justify-content: space-between;
+align-items: center;
+
+}
+
+
+.links a {
+font-size: 22px;
+color: black;
+text-decoration: none;
+margin-left: 20px ;
+
+}
+
+
+.hero {
+
+text-align: center;
+
+padding: 100px 20px ;
+background-color: lightgrey;
+color: black;
+display: flex;
+flex-direction: column;
+
+align-items: center;
+
+
+}
+
+.hero h1 {
+
+font-size: 50px;
+margin-bottom: 20px;
+color: black;
+
+}
+
+.hero p {
+font-size: 20px;
+color: grey;
+
+}
+
+
+.hero button {
+background-color: black;
+color: white;
+padding: 15px 40px ;
+font-size: 20px;
+border:none;
+margin-top: 30px;
+border-radius: 5px;
+}
+
+.Features {
+
+text-align: center;
+padding: 50px;
+background-color: white;
+}
+
+.Features-container {
+
+display: flex;
+gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+
+}
+
+.Features-box {
+
+width: 250px;
+padding:20px ;
+text-align: center;
+border-radius: 10px;
+background-color: white;
+box-shadow: 0 4px 10px rgba(0 , 0 , 0 , 0.1);
+border: 2px solid black;
+
+}
+
+.Features-box h3 {
+    color: black;
+}
+
+.Features-box p {
+    color:black;
+}
+
+.contact {
+
+text-align: center;
+padding: 50px ;
+background-color: lightgray;
+
+}
+
+.form-container {
+
+display: flex;
+
+flex-direction: column;
+max-width: 400px;
+gap: 15px;
+margin-left:auto ;
+margin-right: auto;
+background-color: white;
+padding: 30px;
+border-radius: 8px;
+text-align: left;
+}
+
+.form-container input {
+
+padding: 10px;
+border:1px solid  lightgrey;
+border-radius: 4px;
+
+}
+
+.form-container button {
+
+background-color: darkblue;
+color: white;
+padding: 12px;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
